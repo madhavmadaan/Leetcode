@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/madhavmadaan/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/madhavmadaan/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/madhavmadaan/Leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/madhavmadaan/Leetcode/tree/master/0035-search-insert-position) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/madhavmadaan/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/madhavmadaan/Leetcode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/madhavmadaan/Leetcode/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/madhavmadaan/Leetcode/tree/master/0131-palindrome-partitioning) |
@@ -213,4 +215,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/madhavmadaan/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/madhavmadaan/Leetcode/tree/master/0268-missing-number) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/madhavmadaan/Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
