@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/madhavmadaan/Leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/madhavmadaan/Leetcode/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/madhavmadaan/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/madhavmadaan/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/madhavmadaan/Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/madhavmadaan/Leetcode/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/madhavmadaan/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/madhavmadaan/Leetcode/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/madhavmadaan/Leetcode/tree/master/0049-group-anagrams) |
 | [0138-copy-list-with-random-pointer](https://github.com/madhavmadaan/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/madhavmadaan/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/madhavmadaan/Leetcode/tree/master/0142-linked-list-cycle-ii) |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/madhavmadaan/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/madhavmadaan/Leetcode/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/madhavmadaan/Leetcode/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/madhavmadaan/Leetcode/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/madhavmadaan/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/madhavmadaan/Leetcode/tree/master/0242-valid-anagram) |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/madhavmadaan/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/madhavmadaan/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/madhavmadaan/Leetcode/tree/master/0268-missing-number) |
 ## Trie
